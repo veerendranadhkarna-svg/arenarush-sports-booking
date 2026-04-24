@@ -1,0 +1,80 @@
+.mybookings-page { padding: 40px 0 60px; }
+
+.mybookings-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.mybookings-header h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; }
+.mybookings-header .sub { color: var(--text-muted); font-size: 14px; margin-top: 4px; }
+
+.bookings-loading {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 60px;
+  font-size: 15px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 40px;
+}
+.empty-icon { font-size: 48px; margin-bottom: 16px; }
+.empty-state h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
+.empty-state p { color: var(--text-muted); font-size: 14px; }
+
+.bookings-list { display: flex; flex-direction: column; gap: 14px; }
+
+.booking-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.booking-card-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.booking-sport-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.booking-sport-name { font-size: 17px; font-weight: 600; margin-bottom: 4px; }
+.booking-date { font-size: 13px; color: var(--text-muted); margin-bottom: 3px; }
+.booking-time { font-size: 14px; color: #e03030; font-weight: 500; }
+.booking-payment-id { font-size: 11px; color: var(--text-muted); margin-top: 4px; font-family: monospace; }
+
+.booking-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.booking-amount { font-size: 20px; font-weight: 700; color: #fff; }
+
+.cancel-btn {
+  background: none;
+  border: 1px solid rgba(239,68,68,0.4);
+  color: #ef4444;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s;
+}
+.cancel-btn:hover { background: rgba(239,68,68,0.1); }

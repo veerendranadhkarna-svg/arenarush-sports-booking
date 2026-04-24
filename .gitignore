@@ -1,0 +1,21 @@
+# Spring Boot - Backend
+backend/target/
+backend/*.jar
+backend/*.war
+backend/.mvn/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Secrets - VERY IMPORTANT
+backend/src/main/resources/application-prod.properties
+backend/src/main/resources/.env
+.env
+
+# React / Node - Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env
